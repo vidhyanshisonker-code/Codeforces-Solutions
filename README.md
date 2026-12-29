@@ -6,14 +6,15 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 2 |
+| 2 | 3 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [brute force](#brute-force) (1)
+- [brute force](#brute-force) (2)
 - [implementation](#implementation) (1)
+- [math](#math) (1)
 
 ---
 
@@ -21,6 +22,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/vidhyanshisonker-code/Codeforces-Solutions/blob/HEAD/4/A%20-%20Watermelon/solution.cpp) |
 | 2280A | [Are They the Same?](https://codeforces.com/contest/2280/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/vidhyanshisonker-code/Codeforces-Solutions/blob/HEAD/2280/A%20-%20Are%20They%20the%20Same%3F/solution.cpp) |
 
 ### implementation
@@ -28,6 +30,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2280A | [Are They the Same?](https://codeforces.com/contest/2280/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/vidhyanshisonker-code/Codeforces-Solutions/blob/HEAD/2280/A%20-%20Are%20They%20the%20Same%3F/solution.cpp) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/vidhyanshisonker-code/Codeforces-Solutions/blob/HEAD/4/A%20-%20Watermelon/solution.cpp) |
 
 ---
 
